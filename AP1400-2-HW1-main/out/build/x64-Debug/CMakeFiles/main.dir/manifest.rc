@@ -1,0 +1,2 @@
+#pragma code_page(65001)
+1 /* CREATEPROCESS_MANIFEST_RESOURCE_ID */ 24 /* RT_MANIFEST */ "E:/code/cpp_learning_self/AP1400-2-HW1/out/build/x64-Debug/CMakeFiles/main.dir/embed.manifest"
